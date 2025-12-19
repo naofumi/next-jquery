@@ -1,15 +1,19 @@
 import Nav from "@/app/components/Nav"
 import AccordionChevron from "@/app/components/AccordionChevron"
+import {SourceCodeLink} from "@/app/components/SourceCodeLink"
 
 export default function Home() {
   return (
     <>
       <div className="max-w-xl mx-auto mt-16">
         <Nav selected="stimulus" />
-        <h1 className="text-center text-5xl text-green-700">Next with Stimulus</h1>
+        <h1 className="mt-16 text-center text-5xl text-green-700">Next with Stimulus</h1>
         <p className="mt-8 text-center text-xl">
-          Using Stimulus inside Next.js.
+          Using Stimulus inside React Server Components.
         </p>
+        <div className="mt-4">
+          <SourceCodeLink href="https://github.com/naofumi/next-jquery/blob/main/app/stimulus/page.tsx"/>
+        </div>
         <p className="mt-4">
           This page is rendered using Server Components in the Next.js App Router.
           There are no Client Components involved.
@@ -20,6 +24,7 @@ export default function Home() {
           It is ideal for pages that use soft-navigation or dynamically render DOM in and out.
         </p>
         <div className="mt-4 border border-green-300 rounded-lg">
+          {/* Find the Stimulus controller code in app/layout.tsx */}
           <div
             data-controller="accordion"
             data-accordion-target="togglable"
@@ -29,7 +34,7 @@ export default function Home() {
             h-8 font-bold p-2 flex flex-row justify-between items-center
             aria-[expanded=false]:rounded-b-lg hover:bg-green-200"
           >
-            <span>Title – This part is a Server Component.</span>
+            <span>Title – This part has the Stimulus `data-action` attribute.</span>
             <AccordionChevron/>
           </div>
           <div
@@ -37,7 +42,7 @@ export default function Home() {
             text-gray-600
             h-32 p-2 rounded-b-lg"
           >
-            Accordion Content – This part is a Server Component.
+            Accordion Content
           </div>
         </div>
       </div>

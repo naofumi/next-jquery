@@ -10,24 +10,23 @@ export default function About() {
           Adding interactivity to React Server Components.
         </p>
         <p className="mt-4 text-justify">
-          React Server Components (&quot;use server&quot; in Next.js App Router) are rendered ahead of time.
-          Only the RSC payload is sent to the browser. They are not hydrated and are therefore not interactive.
+          React Server Components are rendered on the server and are sent to the browser as RSC payloads.
+          They are not hydrated and are therefore not interactive.
         </p>
         <p className="mt-4 text-justify">
-          To add interactivity, you are recommended to replace parts of the Server Components with React Client Components,
-          which will be sent to the browser and hydrated.
+          To add interactivity, you are recommended to replace parts of the Server Components with Client Components.
+          Client Components will additionally send JavaScript to the browser so that the components can be hydrated and hence made interactive.
         </p>
         <p className="mt-4 text-justify">
           However, this is not the only way.
         </p>
         <p className="mt-4 text-justify">
-          Once on the browser, React Server Components are just HTML.
-          There is no need to use React to add interactivity.
           Developers have used either jQuery or vanilla JavaScript to add interactivity to HTML pages since 1995.
+          Instead of Client Components, you can use any of these technologies.
         </p>
         <p className="mt-4 text-justify">
-          Here, I demonstrate how to add interactivity to React Server Components using jQuery,
-          Hotwire Stimulus and React Client Components.
+          Here, I demonstrate how to add interactivity to React Server Components without using Client Components.
+          I will demonstrate using jQuery and Hotwire Stimulus, in addition to Client Components.
         </p>
       </div>
     </>
