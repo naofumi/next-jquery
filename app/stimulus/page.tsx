@@ -1,6 +1,11 @@
 import Nav from "@/app/components/Nav"
 import AccordionChevron from "@/app/components/AccordionChevron"
 import {SourceCodeLink} from "@/app/components/SourceCodeLink"
+import type {Metadata} from "next"
+
+export const metadata: Metadata = {
+  title: "Next with Stimulus | Next jQuery",
+};
 
 export default function Home() {
   return (
@@ -30,18 +35,12 @@ export default function Home() {
             data-accordion-target="togglable"
             data-action="click->accordion#toggle"
             aria-expanded="false"
-            className="group peer bg-green-300 text-green-700 cursor-pointer rounded-t-lg
-            h-8 font-bold p-2 flex flex-row justify-between items-center
-            aria-[expanded=false]:rounded-b-lg hover:bg-green-200"
+            className="group peer accordion__title"
           >
             <span>Title – This part has the Stimulus `data-action` attribute.</span>
             <AccordionChevron/>
           </div>
-          <div
-            className="peer-aria-[expanded=false]:hidden
-            text-gray-600
-            h-32 p-2 rounded-b-lg"
-          >
+          <div className="accordion__content">
             Accordion Content
           </div>
         </div>

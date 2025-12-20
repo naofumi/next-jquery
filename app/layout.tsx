@@ -15,6 +15,7 @@ export default function RootLayout({
   return (
     <html lang="en">
     <head>
+      {/* Scripts to load jQuery and the jQuery code */}
       <Script
         id="script-jquery"
         src="https://code.jquery.com/jquery-3.6.0.min.js"
@@ -31,6 +32,8 @@ export default function RootLayout({
           });
         `}
       </Script>
+
+      {/* Scripts to load Stimulus and the Stimulus controller code */}
       <Script
         id="script-stimulus-application"
         strategy="afterInteractive"
