@@ -21,14 +21,14 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3",
     "@tailwindcss/postcss": "^4",
+    "@types/jquery": "^3.5.32",
     "@types/node": "^20.19.27",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.1.5",
     "tailwindcss": "^4",
-    "@types/jquery": "^3.5.32",
     "typescript": "^7",
-    "wrangler": "4.59.1"
+    "wrangler": "^4.169.1"
   }
 }
